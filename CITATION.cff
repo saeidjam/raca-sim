@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the accompanying article."
+title: "raca-sim: Reality-Aware Communications reference implementation and companion simulations"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+authors:
+  - family-names: Jamshidi
+    given-names: Saeid
+  - family-names: Nafi
+    given-names: Kawser Wazed
+  - family-names: Khomh
+    given-names: Foutse
+preferred-citation:
+  type: article
+  title: "Reality-Aware Communications for Secure Multimodal Embodied IoT"
+  authors:
+    - family-names: Jamshidi
+      given-names: Saeid
+    - family-names: Nafi
+      given-names: Kawser Wazed
+    - family-names: Khomh
+      given-names: Foutse
+  journal: "IEEE Communications Magazine"
+  status: submitted
+  year: 2026

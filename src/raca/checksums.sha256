@@ -1,0 +1,5 @@
+# SHA-256 of the companion results reported in the article (seeds 101-110).
+# Produced by `raca run all` (wire layer on or off gives identical files).
+53cc5fa0075d04f80c62dc90e4164c6bd9835e13623f34ee46939e2de6a68311  e1.csv
+76c0548de2c44386e11e51b09cda368beb863c6456334ee9e6d8d435a009ac68  e2.csv
+d3a73e6fd1e205c15779b3e750eb5bf45c8691bc891c468de07082eabbd7eb4e  e3.csv
