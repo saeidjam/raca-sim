@@ -26,7 +26,7 @@ jobs:
         run: |
           raca run all --out results --quiet
           raca verify --strict --out results
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: matrix.python-version == '3.13'
         with:
           name: results
